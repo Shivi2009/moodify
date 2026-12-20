@@ -1,0 +1,93 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    color: white;
+    font-family: Arial, sans-serif;
+    display: flex;
+    gap: 10px;
+    padding: 10px;
+    height: 100vh;
+}
+
+nav {
+    width: 220px;
+    flex-shrink: 0;
+    background-color: rgb(18, 18, 18);
+    border-radius: 8px;
+    padding: 20px;
+}
+
+nav h2 {
+    color: yellow;
+    margin-bottom: 24px;
+    font-size: 24px;
+}
+
+nav a {
+    display: block;
+    color: silver;
+    text-decoration: none;
+    font-weight: bold;
+    margin-bottom: 16px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: white;
+}
+
+main {
+    flex: 1;
+    background-color: rgb(18, 18, 18);
+    border-radius: 8px;
+    padding: 24px;
+    overflow-y: auto;
+}
+
+section {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 32px;
+}
+
+section h3 {
+    width: 100%;
+    font-size: 22px;
+    margin-bottom: 4px;
+    color:yellow;
+}
+
+section div {
+    width: 220px;
+    min-height: 170px;
+    background-color: rgb(24, 24, 24);
+    border-radius: 8px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 12px;
+    cursor: pointer;
+    border-top: 4px solid yellow;
+}
+
+section div:hover {
+    background-color: rgb(40, 40, 40);
+}
+
+section div audio {
+    width: 100%;
+    height: 36px;
+}
+
+section div p {
+    font-weight: bold;
+    font-size: 15px;
+    color: white;
+}
